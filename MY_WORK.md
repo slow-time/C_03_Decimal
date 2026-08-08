@@ -3,5 +3,5 @@
 - arithmetic/s21_sub.c
 - arithmetic/s21_mul.c
 - arithmetic/s21_div.c
-- convertor/convertor.c
+- comparsion/comparsion.c
 
